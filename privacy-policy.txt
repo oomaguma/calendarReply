@@ -19,7 +19,8 @@ breach.
 WHAT THE APP LOOKS AT
 ---------------------
 
-The Mail extension checks the messages you open for calendar invites.
+The Mail extension looks for calendar invites in your email. It runs
+when you open a message, and macOS can also run it in the background.
 The app also uses your calendar to list the calendars you can choose
 from, add events, spot duplicates, and change, move or remove events
 when you ask. All of that happens on your Mac.
@@ -35,8 +36,8 @@ WHAT STAYS ON YOUR MAC
   pick it from a guest list. They let the app recognize an invite
   without saving its text.
 
-- Calendar's ID for each event you added, and the last time Mail used
-  the extension.
+- Calendar's ID for each event you added, the last time Mail or macOS
+  ran the extension, and which build of the app that was.
 
 - If you choose a calendar for your events, its ID and a scrambled
   fingerprint of its name and account.
