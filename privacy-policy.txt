@@ -1,0 +1,99 @@
+CALENDAR REPLY PRIVACY POLICY
+=============================
+
+Effective December 30, 2026
+
+WE DO NOT TRACK ANYTHING.
+
+That's the policy. Apple likes details, so here they are.
+
+
+WHAT WE COLLECT
+---------------
+
+Nothing. The app has no accounts, no ads and no analytics code, and it
+sends us no data. We have nothing to sell, share or lose in a data
+breach.
+
+
+WHAT THE APP LOOKS AT
+---------------------
+
+The Mail extension checks the messages you open for calendar invites.
+The app also uses your calendar to list the calendars you can choose
+from, add events, spot duplicates, and change, move or remove events
+when you ask. All of that happens on your Mac.
+
+
+WHAT STAYS ON YOUR MAC
+----------------------
+
+- Counts for your stats window, the month of each answer and added
+  event, and your last answer to each invite.
+
+- Scrambled fingerprints of invites, and of your address if you had to
+  pick it from a guest list. They let the app recognize an invite
+  without saving its text.
+
+- Calendar's ID for each event you added, and the last time Mail used
+  the extension.
+
+- If you choose a calendar for your events, its ID and a scrambled
+  fingerprint of its name and account.
+
+- Temporary copies of replies, so Mail can attach them. Old ones are
+  cleared out when the app starts.
+
+
+WHAT LEAVES YOUR MAC
+--------------------
+
+Your reply, when you answer an invite. It goes to the organizer through
+your own email account. It includes your answer, your name and address
+from the guest list, the organizer's name and address, and the event's
+title, dates, time zone and ID. If your calendar syncs with a service
+such as iCloud or Google, events you add sync there too.
+
+
+WHAT APPLE DOES
+---------------
+
+Apple runs the App Store and handles the optional tip, so we never see
+your payment details. Apple gives us download and sales totals. If
+you've agreed to share analytics with app developers, Apple may also
+give us usage figures and crash reports. Apple's own privacy policy
+covers all that.
+
+
+IF YOU EMAIL US
+---------------
+
+Then we'll know your email address, because that's how email works.
+We'll use it only to answer you, and we'll delete the conversation if
+you ask.
+
+If you ask for help on our GitHub page, what you post there is public,
+and GitHub's own privacy policy applies.
+
+
+CHANGING YOUR MIND
+------------------
+
+- Turn off the Mail part: Mail > Settings > Extensions.
+
+- Take back permissions: System Settings > Privacy & Security, under
+  Calendars and Automation.
+
+- Delete everything: move the app to the Trash. In your Library folder,
+  delete the items named Calendar Reply or containing
+  jmyers.calendarReply from Containers, Group Containers and Application
+  Scripts. Events you added stay in Calendar until you delete them.
+
+We can't delete your data for you, because we don't have it.
+
+
+CHANGES AND QUESTIONS
+---------------------
+
+If this policy changes, the new version and its date will be at this
+same address. Questions go to calendarReplyHelp@icloud.com.
