@@ -37,7 +37,8 @@ WHAT STAYS ON YOUR MAC
   without saving its text.
 
 - Calendar's ID for each event you added, the last time Mail or macOS
-  ran the extension, and which build of the app that was.
+  ran the extension, which build of the app that was, and whether the
+  script that sends replies is installed.
 
 - If you choose a calendar for your events, its ID and a scrambled
   fingerprint of its name and account.
@@ -85,10 +86,14 @@ CHANGING YOUR MIND
 - Take back permissions: System Settings > Privacy & Security, under
   Calendars and Automation.
 
-- Delete everything: move the app to the Trash. In your Library folder,
-  delete the items named Calendar Reply or containing
-  jmyers.calendarReply from Containers, Group Containers and Application
-  Scripts. Events you added stay in Calendar until you delete them.
+- Delete everything: if you installed the script that sends replies,
+  delete it first, because it stays on your Mac when you delete the app.
+  Then move the app to the Trash. Your stats, notes and settings stay
+  behind too. To remove them, open your Library folder and delete the
+  items named Calendar Reply or containing jmyers.calendarReply from
+  Containers and Group Containers. The script is in Application Scripts.
+  Help in the app lists the exact places. Events you added stay in
+  Calendar until you delete them.
 
 We can't delete your data for you, because we don't have it.
 
